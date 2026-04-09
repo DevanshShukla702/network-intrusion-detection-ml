@@ -1,0 +1,17 @@
+# Large data files
+data/*.csv
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Models (can be large)
+*.pkl
+*.joblib
+
+# Environment
+.env
+venv/
